@@ -242,3 +242,22 @@ box-shadow: 0 2px 8px rgba(0, 0, 0, 0.04);
   font-size: 16px;
   color: var(--text-dark);
 }
+.pills{
+  display: flex;
+  gap: 10px;
+  margin-top: 14px;
+}
+.pill{
+  font-size: 14px;
+  font-weight: 500;
+  padding: 10px;
+  border-radius: 999px;
+}
+.pill-practice{
+  background:#e6f0ea ;
+  color: var(--sidebar-bottom);
+}
+.pill-late{
+  background:#fbeae8 ;
+  color: #b43c2e;
+}
