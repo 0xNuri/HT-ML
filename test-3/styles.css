@@ -47,6 +47,19 @@ body {
   );
   color: #ffffff;
   padding: 20px 16px;
+  transition: width 0.2s ease, padding 0.2s ease;
+}
+.sidebar.collapsed{
+  width: 0;
+  padding: 0;
+  overflow: hidden;
+}
+.toggle-btn{
+  background: none;
+  border: none;
+  cursor: pointer;
+  font-size: 20px;
+  color: var(--text-dark);
 }
 .sidebar-bottom {
   margin-top: auto;
